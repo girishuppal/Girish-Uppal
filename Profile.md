@@ -27,6 +27,8 @@
   - Project
   - Outlook
   - Exchange
+  - Word | Excel | PowerPoint
+  - Visio
 - Microsoft Azure
   - Entra ID
   - Web Apps
@@ -37,3 +39,12 @@
   - JavaScript
   - Python
   - C#
+- Command Line
+  - PowerShell
+  - CLI
+- WordPress
+- **ALM | Source Control
+  - Azure DevOps
+  - Jira
+  - Git
+  - GitHub
