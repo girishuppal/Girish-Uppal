@@ -35,6 +35,7 @@
   - Logic Apps
   - Functions
 - Languages
+  - Liquid
   - Typescript
   - JavaScript
   - Python
