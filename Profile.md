@@ -27,25 +27,34 @@
   - Project
   - Outlook
   - Exchange
-  - Word | Excel | PowerPoint
+  - Word | Excel | PowerPoint | One Note
+  - One Drive
   - Visio
+  - Form
+  - Teams 
 - Microsoft Azure
   - Entra ID
   - Web Apps
   - Logic Apps
   - Functions
+  - Azure SQL Database
+  - Azure Data Factory
 - Languages
   - Liquid
   - Typescript
   - JavaScript
   - Python
   - C#
+  - React
 - Command Line
   - PowerShell
   - CLI
 - WordPress
-- **ALM | Source Control
+- ALM | Source Control
   - Azure DevOps
   - Jira
   - Git
   - GitHub
+- Others
+  - Microsoft Purview
+  
