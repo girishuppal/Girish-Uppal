@@ -43,10 +43,21 @@
 - Server Logic
 - Liquid Code
 
-
 ### Microsoft Fabric
 - Create Notebook
 - Create Lakehouse
 - Manage Fabric Workspace
 - Fabric Capacity management
 - Fabric Governance
+
+### SharePoint
+- Site Creation
+- Site Governance
+- Site Administration
+- SharePoint Advanced Management
+- SharePoint Compliance
+
+### Dynamics 365
+## D365 Customer Service
+## D365 Sales
+## D365 Customer Insights
