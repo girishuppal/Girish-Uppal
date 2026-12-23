@@ -57,4 +57,9 @@
   - GitHub
 - Others
   - Microsoft Purview
+- Artificial Intelligence (AI)
+  - Build Agents
+    - M365 Copilot
+    - Copilot Studio
+    - Microsoft Foundry  
   
